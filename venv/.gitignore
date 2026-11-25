@@ -15,3 +15,5 @@ pytest.ini
 # Dependências do projeto
 requirements.txt
 
+ pages/__pycache__/
+
