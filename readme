@@ -26,6 +26,19 @@ Para visualizar os testes com mais detalhes:
 pytest -v
 
 
+Ocultar as pastas "pycache" no VS Code:
+Pressione Ctrl + Shift + P.
+Pesquise por Preferences: Open User Settings (JSON).
+Adicione a seguinte configuração:
+
+
+{
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.pytest_cache": true
+    }
+}
+
 
 
 
