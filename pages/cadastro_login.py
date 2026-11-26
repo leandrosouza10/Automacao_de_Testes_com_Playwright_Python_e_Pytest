@@ -12,3 +12,6 @@ class Cadastro_login(BasePage):
         self.input_senha_login.fill(senha)
         self.botao_login.click()
 
+
+
+  

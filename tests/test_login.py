@@ -7,7 +7,7 @@ def test_login_valido(page):
     login.acessar_cadastro_login()
     login.fazer_login(email="teste@testeabcde.com", senha="123456789")
     expect(page.get_by_role("link", name="Logout")).to_be_visible()
-    #page.pause()
+    page.pause()
 
 def test_nao_logado(page):
     login = Cadastro_login(page)
