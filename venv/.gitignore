@@ -5,6 +5,7 @@ venv/
 # Cache do Python
 __pycache__/
 *.pyc
+*.pyo
 
 # Cache do Pytest
 .pytest_cache/
