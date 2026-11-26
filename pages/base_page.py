@@ -8,7 +8,7 @@ class BasePage:
         self.botao_cadastro_login = page.get_by_role("link", name=" Signup / Login")
 
     def acessar_home(self):
-        self.page.goto("https://www.automationexercise.com/")
+        self.page.goto("")
 
     def acessar_carrinho(self):
         self.botao_carrinho.click()
